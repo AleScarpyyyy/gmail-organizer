@@ -1,0 +1,13 @@
+{
+  "archive": true,
+  "categories": [
+    {"name": "Work", "color": "blue", "description": "Employer, colleagues, HR, payslips, contracts", "from": []},
+    {"name": "Job offers", "color": "teal", "description": "Job alerts, recruiters, application updates", "from": []},
+    {"name": "Purchases", "color": "green", "description": "Receipts, invoices, orders, shipping, tickets", "from": []},
+    {"name": "Accounts & security", "color": "red", "description": "Verification codes, sign-in alerts, password resets", "from": [], "subject": ["verification code", "security code"]},
+    {"name": "Learning & events", "color": "purple", "description": "Courses, school, university, conferences", "from": []},
+    {"name": "Newsletters", "color": "orange", "description": "News and articles the user subscribed to", "from": []},
+    {"name": "Social", "color": "pink", "description": "Social network notifications", "from": []},
+    {"name": "Promotions", "color": "gray", "description": "Discounts, offers, marketing", "from": []}
+  ]
+}

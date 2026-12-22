@@ -1,0 +1,8 @@
+# Personal data: rules reveal who writes to you
+gmail-rules*.json
+gmail-filters*.xml
+mailFilters*.xml
+
+__pycache__/
+*.pyc
+*.zip
